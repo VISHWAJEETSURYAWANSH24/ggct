@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | GGCT</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body{
+            font-family:'Poppins',sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+<!-- Navbar -->
+<nav class="fixed top-0 left-0 w-full bg-white shadow-lg z-50">
+<div class="max-w-7xl mx-auto flex justify-between items-center h-20 px-6">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-blue-700 flex justify-center items-center text-white font-bold text-xl">
+G
+</div>
+<div>
+<h1 class="font-bold text-xl text-blue-900">GGCT</h1>
+<p class="text-xs text-gray-500">Excellence in Education</p>
+</div>
+</div>
+<!-- Desktop Menu -->
+<div class="hidden md:flex gap-8 font-medium">
+<a href="index.html" class="hover:text-blue-700 transition duration-300">
+    Home
+</a>
+<div class="relative group">
+  <a href="about.html" class="hover:text-blue-700 transition duration-300">
+    About
+</a>
+    <!-- Dropdown -->
+    <div
+        class="absolute left-0 top-full mt-1 w-72 bg-white rounded-md shadow-2xl border border-gray-200
+        opacity-0 invisible
+        group-hover:opacity-100
+        group-hover:visible
+        transition-all duration-300
+        z-[99999]">
+        <a href="why-choose-us.html"
+           class="block px-6 py-3 hover:bg-blue-50">
+            Why Choose Us
+        </a>
+        <a href="vision.html"
+           class="block px-6 py-3 hover:bg-blue-50">
+            Vision & Mission
+        </a>
+        <a href="management.html"
+           class="block px-6 py-3 hover:bg-blue-50">
+            Management Board
+        </a>
+        <a href="ranking.html"
+           class="block px-6 py-3 hover:bg-blue-50">
+            National Ranking
+        </a>
+        <a href="events.html"
+           class="block px-6 py-3 hover:bg-blue-50">
+            Events
+        </a>
+        <a href="aicte.html"
+           class="block px-6 py-3 hover:bg-blue-50">
+            AICTE Approval Letters
+        </a>
+        <a href="ariia.html"
+           class="block px-6 py-3 hover:bg-blue-50">
+            ARIIA Report
+        </a>
+        <a href="alumni.html"
+           class="block px-6 py-3 hover:bg-blue-50">
+            Alumni
+        </a>
+    </div>
+</div>
+<a href="admissions.html" class="hover:text-blue-700 transition duration-300">
+    Admissions
+</a>
+<a href="departments.html" class="hover:text-blue-700 transition duration-300">
+    Departments
+</a>
+<a href="newsletter.html" class="hover:text-blue-700 transition duration-300">
+    Newsletter
+</a>
+<a href="placements.html" class="hover:text-blue-700 transition duration-300">
+    Training &amp; Placements
+</a>
+<a href="research.html" class="hover:text-blue-700 transition duration-300">
+    Research &amp; Development
+</a>
+<a href="gallery.html" class="hover:text-blue-700 transition duration-300">
+    Gallery
+</a>
+<a href="contact.html" class="hover:text-blue-700 transition duration-300">
+    Contact
+</a>
+<a href="clubs.html" class="hover:text-blue-700 transition duration-300">
+    Clubs
+</a>
+</div>
+<!-- Desktop Button -->
+<a href="#" class="hidden md:block bg-blue-700 text-white px-5 py-2 rounded-lg">
+Apply Now
+</a>
+<!-- Mobile Button -->
+<!-- Mobile Button -->
+<button
+id="menu-btn"
+class="md:hidden p-2 rounded-lg hover:bg-gray-100 transition">
+<svg xmlns="http://www.w3.org/2000/svg"
+class="w-8 h-8"
+fill="none"
+viewBox="0 0 24 24"
+stroke="currentColor">
+<path
+stroke-linecap="round"
+stroke-linejoin="round"
+stroke-width="2"
+d="M4 6h16M4 12h16M4 18h16"/>
+</svg>
+</button>
+</div>
+<!-- Mobile Menu -->
+<div
+id="mobile-menu"
+class="hidden md:hidden bg-white border-t shadow-lg">
+<a href="index.html"
+class="block px-5 py-3 hover:bg-blue-50">
+Home
+</a>
+<button
+id="about-btn"
+class="w-full flex justify-between items-center px-5 py-3 hover:bg-blue-50">
+<span>About</span>
+<span id="about-arrow">▼</span>
+</button>
+<div id="about-dropdown" class="hidden bg-gray-50">
+<a href="why-choose-us.html"
+class="block pl-10 py-3 hover:bg-blue-100">
+Why Choose Us
+</a>
+<a href="vision.html"
+class="block pl-10 py-3 hover:bg-blue-100">
+Vision & Mission
+</a>
+<a href="management.html"
+class="block pl-10 py-3 hover:bg-blue-100">
+Management Board
+</a>
+<a href="ranking.html"
+class="block pl-10 py-3 hover:bg-blue-100">
+National Ranking
+</a>
+<a href="events.html"
+class="block pl-10 py-3 hover:bg-blue-100">
+Events
+</a>
+<a href="aicte.html"
+class="block pl-10 py-3 hover:bg-blue-100">
+AICTE Approval Letters
+</a>
+<a href="ariia.html"
+class="block pl-10 py-3 hover:bg-blue-100">
+ARIIA Report
+</a>
+<a href="alumni.html"
+class="block pl-10 py-3 hover:bg-blue-100">
+Alumni
+</a>
+</div>
+<a href="facilities.html"
+class="block px-5 py-3 hover:bg-blue-50">
+Facilities
+</a>
+<a href="admissions.html"
+class="block px-5 py-3 hover:bg-blue-50">
+Admissions
+</a>
+<a href="departments.html"
+class="block px-5 py-3 hover:bg-blue-50">
+Departments
+</a>
+<a href="newsletter.html"
+class="block px-5 py-3 hover:bg-blue-50">
+Newsletter
+</a>
+<a href="placements.html"
+class="block px-5 py-3 hover:bg-blue-50">
+Training & Placements
+</a>
+<a href="research.html"
+class="block px-5 py-3 hover:bg-blue-50">
+Research & Development
+</a>
+<a href="gallery.html"
+class="block px-5 py-3 hover:bg-blue-50">
+Gallery
+</a>
+<a href="clubs.html"
+class="block px-5 py-3 hover:bg-blue-50">
+Clubs
+</a>
+<a href="contact.html"
+class="block px-5 py-3 hover:bg-blue-50">
+Contact
+</a>
+<a
+href="#"
+class="block mx-5 my-4 text-center bg-blue-700 text-white py-3 rounded-lg">
+Apply Now
+</a>
+</div>
+</nav>
+<!-- Hero -->
+<section class="relative mt-20 h-[400px]">
+<img
+src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=80"
+class="w-full h-full object-cover">
+<div class="absolute inset-0 bg-blue-900/70"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="text-center text-white">
+<h1 class="text-5xl md:text-6xl font-bold">
+Welcome to ggct
+</h1>
+<p class="mt-5 text-lg">
+    Discover excellence in engineering education at GGCT.
+</p>
+</div>
+</div>
+</section>
+<!-- About -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div>
+<img
+src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80"
+class="rounded-xl shadow-xl">
+</div>
+<div>
+<h2 class="text-4xl font-bold text-blue-900">
+Who We Are
+</h2>
+<p class="mt-6 text-gray-600 leading-8">
+Our institution is dedicated to academic excellence,
+innovation, and holistic student development.
+We strive to provide industry-oriented education
+through experienced faculty, modern laboratories,
+and practical learning experiences.
+</p>
+<p class="mt-5 text-gray-600 leading-8">
+Students are encouraged to develop leadership,
+problem-solving abilities, teamwork, and technical
+skills to become globally competent professionals.
+</p>
+<div class="mt-8">
+<a href="#"
+class="bg-blue-700 text-white px-8 py-4 rounded-lg hover:bg-blue-800">
+Explore Programs
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Vision Mission -->
+<section class="py-20 bg-gray-100">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center">
+<h2 class="text-4xl font-bold">
+Vision & Mission
+</h2>
+<p class="text-gray-500 mt-4">
+Building future leaders through quality education.
+</p>
+</div>
+<div class="grid md:grid-cols-2 gap-10 mt-14">
+<div class="bg-white rounded-xl shadow-lg p-10">
+<div class="text-5xl mb-6">
+🎯
+</div>
+<h3 class="text-2xl font-bold text-blue-800">
+Our Vision
+</h3>
+<p class="mt-5 text-gray-600 leading-8">
+To become a center of excellence in education,
+research, innovation, and entrepreneurship,
+producing socially responsible professionals.
+</p>
+</div>
+<div class="bg-white rounded-xl shadow-lg p-10">
+<div class="text-5xl mb-6">
+🚀
+</div>
+<h3 class="text-2xl font-bold text-blue-800">
+Our Mission
+</h3>
+<p class="mt-5 text-gray-600 leading-8">
+Provide quality technical education,
+encourage innovation,
+strengthen industry collaboration,
+and prepare students for successful careers.
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Highlights -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center">
+<h2 class="text-4xl font-bold">
+Institution Highlights
+</h2>
+</div>
+<div class="grid md:grid-cols-4 gap-8 mt-16">
+<div class="bg-blue-50 rounded-xl p-8 text-center">
+<h3 class="text-5xl font-bold text-blue-700">
+20+
+</h3>
+<p class="mt-3">
+Departments
+</p>
+</div>
+<div class="bg-blue-50 rounded-xl p-8 text-center">
+<h3 class="text-5xl font-bold text-blue-700">
+500+
+</h3>
+<p class="mt-3">
+Faculty Members
+</p>
+</div>
+<div class="bg-blue-50 rounded-xl p-8 text-center">
+<h3 class="text-5xl font-bold text-blue-700">
+10000+
+</h3>
+<p class="mt-3">
+Students
+</p>
+</div>
+<div class="bg-blue-50 rounded-xl p-8 text-center">
+<h3 class="text-5xl font-bold text-blue-700">
+95%
+</h3>
+<p class="mt-3">
+Placement Rate
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose -->
+<section class="py-20 bg-gray-100">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-4xl font-bold text-center">
+Why Choose Us
+</h2>
+<div class="grid md:grid-cols-3 gap-8 mt-16">
+<div class="bg-white rounded-xl shadow-lg p-8">
+<h3 class="font-bold text-xl">
+Experienced Faculty
+</h3>
+<p class="mt-4 text-gray-600">
+Learn from qualified professors with academic and industry experience.
+</p>
+</div>
+<div class="bg-white rounded-xl shadow-lg p-8">
+<h3 class="font-bold text-xl">
+Modern Infrastructure
+</h3>
+<p class="mt-4 text-gray-600">
+Smart classrooms, laboratories, libraries, and innovation centers.
+</p>
+</div>
+<div class="bg-white rounded-xl shadow-lg p-8">
+<h3 class="font-bold text-xl">
+Excellent Placements
+</h3>
+<p class="mt-4 text-gray-600">
+Career guidance, internships, and placement opportunities with leading companies.
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA -->
+<section class="bg-blue-800 py-20 text-center text-white">
+<h2 class="text-5xl font-bold">
+Become Part of Our Journey
+</h2>
+<p class="mt-5 text-blue-100">
+Admissions are open for the upcoming academic session.
+</p>
+<button class="mt-8 bg-white text-blue-800 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100">
+Apply Now
+</button>
+</section>
+<!-- Footer -->
+<footer class="bg-gray-900 text-gray-300 py-12">
+<div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-8 px-6">
+<div>
+<h3 class="text-white text-xl font-bold">
+GGCT
+</h3>
+<p class="mt-4">
+Providing quality education with innovation and excellence.
+</p>
+</div>
+<div>
+<h3 class="text-white font-semibold">
+Quick Links
+</h3>
+<ul class="mt-4 space-y-2">
+<li>Home</li>
+<li>About</li>
+<li>Programs</li>
+<li>Admissions</li>
+</ul>
+</div>
+<div>
+<h3 class="text-white font-semibold">
+Programs
+</h3>
+<ul class="mt-4 space-y-2">
+<li>CSE</li>
+<li>Mechanical</li>
+<li>Civil</li>
+<li>Electronics</li>
+</ul>
+</div>
+<div>
+<h3 class="text-white font-semibold">
+Contact
+</h3>
+<p class="mt-4">
+Jabalpur, Madhya Pradesh<br>
+Email: info@example.com<br>
+Phone: +91 XXXXX XXXXX
+</p>
+</div>
+</div>
+<div class="text-center text-gray-500 mt-10">
+© 2026 GGCT. All Rights Reserved.
+</div>
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+    }
+});
+</script>
+</script>
+</body>
+</html>
